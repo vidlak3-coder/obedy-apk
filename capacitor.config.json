@@ -1,7 +1,7 @@
 {
   "appId": "cz.vidlak3.obedy",
   "appName": "Obědy",
-  "webDir": ".",
+  "webDir": "www",
   "server": {
     "androidScheme": "https"
   }
