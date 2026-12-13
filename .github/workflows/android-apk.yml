@@ -16,6 +16,9 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: npm install
+      - run: |
+          mkdir -p www
+          cp index.html config.js manifest.json sw.js icon.svg icon-192.png icon-512.png www/
       - run: npx cap add android
       - run: npx cap sync android
       - run: cd android && ./gradlew assembleDebug
